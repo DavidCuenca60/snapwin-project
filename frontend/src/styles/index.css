@@ -1,0 +1,32 @@
+/*
+  estilos del frontend
+*/
+
+@import "./base/reset.css";
+@import "./base/variables.css";
+
+/*(header, botones) */
+@import "./shared/layout.css";
+@import "./shared/header.css";
+@import "./shared/typography.css";
+@import "./shared/buttons.css";
+
+/* Jugador — celular */
+@import "./pages/client/index.css";
+@import "./pages/client/register.css";
+@import "./pages/client/prizes.css";
+@import "./pages/client/instructions.css";
+@import "./pages/client/waiting.css";
+@import "./pages/client/shake.css";
+@import "./pages/client/dodge.css";
+@import "./pages/client/result.css";
+
+/* Mall — pantalla grande */
+@import "./pages/mall/layout.css";
+@import "./pages/mall/header.css";
+@import "./pages/mall/attract.css";
+@import "./pages/mall/waiting.css";
+@import "./pages/mall/shake-live.css";
+@import "./pages/mall/dodge-live.css";
+@import "./pages/mall/results.css";
+@import "./pages/mall/responsive.css";
